@@ -115,6 +115,33 @@ body {
 	color: rgba(225, 233, 246, 0.72);
 }
 
+.contact-message {
+	display: grid;
+	gap: 4px;
+	max-width: 34rem;
+	margin-top: 2px;
+	padding: 18px 20px;
+	border-left: 4px solid #7df8b3;
+	border-radius: 8px 18px 18px 8px;
+	background:
+		linear-gradient(135deg, rgba(125, 248, 179, 0.16), rgba(151, 115, 255, 0.12)),
+		rgba(255, 255, 255, 0.025);
+	box-shadow: 0 16px 36px rgba(91, 234, 164, 0.08);
+	font-size: clamp(1.05rem, 1.5vw, 1.22rem);
+	font-weight: 800;
+	line-height: 1.5;
+	color: #f7fff9;
+	letter-spacing: -0.01em;
+}
+
+.contact-message span {
+	color: #7df8b3;
+	font-size: 0.78rem;
+	font-weight: 800;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+
 .download-row {
 	display: flex;
 	align-items: center;

@@ -40,9 +40,11 @@ async function handleSubmit(e: FormEvent<HTMLFormElement>) {
             motion, and useful interactions.
             I have a strong background in both design and development, allowing me to create
             seamless user experiences from concept to implementation.
-
-            Do you have a project in mind? Let&apos;s collaborate and bring your vision to life.
           </p>
+          <div className="contact-message">
+            <span>Do you have a project in mind?</span>
+            Let&apos;s collaborate and bring your vision to life.
+          </div>
           <div className="download-row">
             <a className="download-button" href="/CV.docx" download="Chebosis-Lynn-Kuboi-CV.docx">
   Download CV
