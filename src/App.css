@@ -1,0 +1,50 @@
+.Title {
+  text-align: center;
+  padding: 20px;
+}
+
+body {
+  background-color: #0F131C;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.welcome {
+  color: #00E5FF;
+  font-size: clamp(2rem, 9vw, 80px);
+  line-height: 1.2;
+  letter-spacing: normal;
+  margin: 0 0 20px;
+  padding-bottom: 10px;
+}
+
+.description {
+  color: #FFFFFF;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.more-info {
+  background-color: #00E5FF;
+  color: #0F131C;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.more-info:hover {
+  background-color: #CCCCCC;
+}
+
+.profile-pic {
+  width: min(300px, 70vw);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
