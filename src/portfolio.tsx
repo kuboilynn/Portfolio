@@ -122,7 +122,7 @@ async function handleSubmit(e: FormEvent<HTMLFormElement>) {
 
         <div className="inquiry-panel">
           <div className="panel-header">
-            <span>[ inquiry dispatch ]</span>
+            <span>Make an inquiry</span>
             <span className="panel-status">Avg response &lt; 24h</span>
           </div>
 
