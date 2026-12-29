@@ -38,13 +38,18 @@ async function handleSubmit(e: FormEvent<HTMLFormElement>) {
           <p className="lead">
             I design and build polished digital experiences with a focus on clarity,
             motion, and useful interactions.
+            I have a strong background in both design and development, allowing me to create
+            seamless user experiences from concept to implementation.
+
+            Do you have a project in mind? Let&apos;s collaborate and bring your vision to life.
           </p>
           <div className="download-row">
             <a className="download-button" href="/CV.docx" download="Chebosis-Lynn-Kuboi-CV.docx">
   Download CV
 </a>
-            <span className="experience-note">2 years of experience</span>
+           
           </div>
+          <div  className="experience-note">2 years of experience in Fullstack development and Project management</div>
 
           <div className="contact-grid" aria-label="Quick contact links">
             <a className="contact-card contact-card--primary" href="mailto:kuboilynn4@gmail.com">
