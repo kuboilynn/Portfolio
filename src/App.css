@@ -1,50 +1,198 @@
 .Title {
-  text-align: center;
-  padding: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  width: min(1320px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 72px);
+  text-align: left;
+  background:
+    radial-gradient(circle at 18% 20%, rgba(132, 82, 214, 0.18), transparent 28rem),
+    radial-gradient(circle at 82% 78%, rgba(97, 57, 174, 0.14), transparent 24rem),
+    linear-gradient(135deg, #10091d 0%, #1a0b2f 48%, #0d0818 100%);
 }
 
 body {
-  background-color: #0F131C;
+  background:
+    radial-gradient(circle at 18% 20%, rgba(132, 82, 214, 0.18), transparent 28rem),
+    linear-gradient(135deg, #10091d 0%, #1a0b2f 48%, #0d0818 100%);
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
 }
 
 .welcome {
-  color: #00E5FF;
-  font-size: clamp(2rem, 9vw, 80px);
-  line-height: 1.2;
-  letter-spacing: normal;
-  margin: 0 0 20px;
-  padding-bottom: 10px;
+  max-width: 11ch;
+  color: #f5edff;
+  font-size: clamp(2.8rem, 5.7vw, 5.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  margin: 12px 0 20px;
+}
+
+.intro-copy {
+  max-width: 610px;
+  padding: 24px 0;
+}
+
+.intro-eyebrow {
+  color: #c29aff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
 }
 
 .description {
+  max-width: 38rem;
   color: #FFFFFF;
-  font-size: 18px;
-  line-height: 1.6;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.8;
   margin-bottom: 20px;
 }
 
 .more-info {
-  background-color: #00E5FF;
-  color: #0F131C;
+  background: linear-gradient(110deg, #c29aff, #9f70ed);
+  color: #180d28;
   border: none;
-  padding: 12px 24px;
-  border-radius: 5px;
+  padding: 14px 24px;
+  border-radius: 12px;
   font-size: 16px;
+  font-weight: 700;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  transition: transform 0.2s ease, filter 0.2s ease;
 }
 
 .more-info:hover {
-  background-color: #CCCCCC;
+  transform: translateY(-2px);
+  filter: brightness(1.08);
 }
 
 .profile-pic {
-  width: min(300px, 70vw);
+  width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 50%;
-  margin-bottom: 20px;
+  display: block;
+}
+
+.profile-collage {
+  position: relative;
+  width: min(620px, 100%);
+  aspect-ratio: 1;
+  margin: 10px auto;
+  display: grid;
+  place-items: center;
+}
+
+.profile-collage::before {
+  content: '';
+  position: absolute;
+  width: 74%;
+  height: 74%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(174, 109, 255, 0.18), transparent 68%);
+  filter: blur(8px);
+}
+
+.profile-frame {
+  position: relative;
+  z-index: 2;
+  width: min(300px, 58%);
+  padding: 7px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00e5ff, #7df8b3 55%, #9773ff);
+  box-shadow:
+    0 18px 55px rgba(0, 229, 255, 0.24),
+    0 0 0 10px rgba(15, 19, 28, 0.78);
+}
+
+.collage-image {
+  position: absolute;
+  z-index: 1;
+  display: block;
+  object-fit: cover;
+  border: 3px solid rgba(202, 245, 255, 0.82);
+  background: #101722;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.44);
+}
+
+.collage-image--dashboard {
+  width: 31%;
+  height: 23%;
+  top: -2%;
+  right: -5%;
+  border-radius: 18px;
+  transform: rotate(7deg);
+}
+
+.collage-image--web {
+  width: 25%;
+  height: 31%;
+  left: -8%;
+  top: 24%;
+  border-radius: 16px;
+  transform: rotate(-9deg);
+}
+
+.collage-image--code {
+  width: 28%;
+  height: 22%;
+  right: -6%;
+  bottom: -2%;
+  border-radius: 14px;
+  transform: rotate(-5deg);
+}
+
+.collage-image--data {
+  width: 21%;
+  height: 18%;
+  left: -3%;
+  bottom: 2%;
+  border-radius: 999px;
+  transform: rotate(8deg);
+  border-color: rgba(125, 248, 179, 0.78);
+}
+
+@media (max-width: 600px) {
+  .Title {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 24px 20px 44px;
+    text-align: center;
+  }
+
+  .profile-collage {
+    width: min(420px, 96vw);
+    margin-bottom: 0;
+  }
+
+  .intro-copy {
+    margin: 0 auto;
+    padding-top: 0;
+  }
+
+  .welcome {
+    max-width: none;
+    font-size: clamp(2.5rem, 12vw, 4rem);
+  }
+
+  .description {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .profile-frame {
+    width: 54%;
+  }
+
+  .collage-image--dashboard {
+    width: 29%;
+  }
+
+  .collage-image--web {
+    width: 24%;
+  }
 }
